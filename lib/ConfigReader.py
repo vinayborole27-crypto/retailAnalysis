@@ -6,7 +6,7 @@ def get_app_config(env):
     config.read("configs/application.conf")
     app_conf = {}
     for (key, val) in config.items(env):
-            app_conf[key] = val
+        app_conf[key] = val
     return app_conf
 # loading the pyspark configs and creating a spark conf object
 def get_pyspark_conf(env):
